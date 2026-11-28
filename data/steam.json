@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-11-28T12:32:54.009Z",
-  "currentlyPlaying": null,
+  "updatedAt": "2026-11-28T20:39:10.996Z",
+  "currentlyPlaying": {
+    "appid": 433340,
+    "name": "Slime Rancher",
+    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/433340/header.jpg",
+    "playtime2weeksMinutes": 6,
+    "playtimeForeverMinutes": 356
+  },
   "lastPlayed": {
     "appid": 489830,
     "name": "The Elder Scrolls V: Skyrim Special Edition",
@@ -36,6 +42,13 @@
       "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1062090/header.jpg",
       "playtime2weeksMinutes": 29,
       "playtimeForeverMinutes": 674
+    },
+    {
+      "appid": 433340,
+      "name": "Slime Rancher",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/433340/header.jpg",
+      "playtime2weeksMinutes": 6,
+      "playtimeForeverMinutes": 356
     }
   ]
 }
