@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-28T20:39:10.996Z",
+  "updatedAt": "2026-11-29T01:44:34.684Z",
   "currentlyPlaying": {
-    "appid": 433340,
-    "name": "Slime Rancher",
-    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/433340/header.jpg",
-    "playtime2weeksMinutes": 6,
-    "playtimeForeverMinutes": 356
+    "appid": 933110,
+    "name": "Age of Empires III: Definitive Edition",
+    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/933110/header.jpg",
+    "playtime2weeksMinutes": 240,
+    "playtimeForeverMinutes": 457
   },
   "lastPlayed": {
     "appid": 489830,
@@ -26,8 +26,15 @@
       "appid": 813780,
       "name": "Age of Empires II: Definitive Edition",
       "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/813780/header.jpg",
-      "playtime2weeksMinutes": 413,
-      "playtimeForeverMinutes": 2195
+      "playtime2weeksMinutes": 447,
+      "playtimeForeverMinutes": 2228
+    },
+    {
+      "appid": 933110,
+      "name": "Age of Empires III: Definitive Edition",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/933110/header.jpg",
+      "playtime2weeksMinutes": 240,
+      "playtimeForeverMinutes": 457
     },
     {
       "appid": 271590,
@@ -47,8 +54,8 @@
       "appid": 433340,
       "name": "Slime Rancher",
       "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/433340/header.jpg",
-      "playtime2weeksMinutes": 6,
-      "playtimeForeverMinutes": 356
+      "playtime2weeksMinutes": 17,
+      "playtimeForeverMinutes": 374
     }
   ]
 }
