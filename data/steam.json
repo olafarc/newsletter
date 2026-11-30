@@ -1,11 +1,17 @@
 {
-  "updatedAt": "2026-11-30T09:13:38.999Z",
-  "currentlyPlaying": null,
+  "updatedAt": "2026-11-30T22:45:19.817Z",
+  "currentlyPlaying": {
+    "appid": 464920,
+    "name": "Surviving Mars",
+    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/464920/header.jpg",
+    "playtime2weeksMinutes": 303,
+    "playtimeForeverMinutes": 489
+  },
   "lastPlayed": {
     "appid": 489830,
     "name": "The Elder Scrolls V: Skyrim Special Edition",
     "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/489830/header.jpg",
-    "playtime2weeksMinutes": 1610,
+    "playtime2weeksMinutes": 1494,
     "playtimeForeverMinutes": 6118
   },
   "recent": [
@@ -13,7 +19,7 @@
       "appid": 489830,
       "name": "The Elder Scrolls V: Skyrim Special Edition",
       "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/489830/header.jpg",
-      "playtime2weeksMinutes": 1610,
+      "playtime2weeksMinutes": 1494,
       "playtimeForeverMinutes": 6118
     },
     {
@@ -24,18 +30,18 @@
       "playtimeForeverMinutes": 2305
     },
     {
+      "appid": 464920,
+      "name": "Surviving Mars",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/464920/header.jpg",
+      "playtime2weeksMinutes": 303,
+      "playtimeForeverMinutes": 489
+    },
+    {
       "appid": 933110,
       "name": "Age of Empires III: Definitive Edition",
       "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/933110/header.jpg",
       "playtime2weeksMinutes": 273,
       "playtimeForeverMinutes": 491
-    },
-    {
-      "appid": 464920,
-      "name": "Surviving Mars",
-      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/464920/header.jpg",
-      "playtime2weeksMinutes": 123,
-      "playtimeForeverMinutes": 309
     },
     {
       "appid": 271590,
