@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-11-30T00:33:40.764Z",
+  "updatedAt": "2026-11-30T09:13:38.999Z",
   "currentlyPlaying": null,
   "lastPlayed": {
     "appid": 489830,
     "name": "The Elder Scrolls V: Skyrim Special Edition",
     "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/489830/header.jpg",
-    "playtime2weeksMinutes": 1574,
-    "playtimeForeverMinutes": 6011
+    "playtime2weeksMinutes": 1610,
+    "playtimeForeverMinutes": 6118
   },
   "recent": [
     {
       "appid": 489830,
       "name": "The Elder Scrolls V: Skyrim Special Edition",
       "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/489830/header.jpg",
-      "playtime2weeksMinutes": 1574,
-      "playtimeForeverMinutes": 6011
+      "playtime2weeksMinutes": 1610,
+      "playtimeForeverMinutes": 6118
     },
     {
       "appid": 813780,
@@ -31,6 +31,13 @@
       "playtimeForeverMinutes": 491
     },
     {
+      "appid": 464920,
+      "name": "Surviving Mars",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/464920/header.jpg",
+      "playtime2weeksMinutes": 123,
+      "playtimeForeverMinutes": 309
+    },
+    {
       "appid": 271590,
       "name": "Grand Theft Auto V Legacy",
       "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/271590/header.jpg",
@@ -43,13 +50,6 @@
       "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1062090/header.jpg",
       "playtime2weeksMinutes": 29,
       "playtimeForeverMinutes": 674
-    },
-    {
-      "appid": 433340,
-      "name": "Slime Rancher",
-      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/433340/header.jpg",
-      "playtime2weeksMinutes": 17,
-      "playtimeForeverMinutes": 374
     }
   ]
 }
