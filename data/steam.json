@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-02T09:12:27.006Z",
+  "updatedAt": "2026-12-03T11:49:07.546Z",
   "currentlyPlaying": null,
   "lastPlayed": {
     "appid": 489830,
     "name": "The Elder Scrolls V: Skyrim Special Edition",
     "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/489830/header.jpg",
-    "playtime2weeksMinutes": 1200,
+    "playtime2weeksMinutes": 1062,
     "playtimeForeverMinutes": 6118
   },
   "recent": [
@@ -13,7 +13,7 @@
       "appid": 489830,
       "name": "The Elder Scrolls V: Skyrim Special Edition",
       "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/489830/header.jpg",
-      "playtime2weeksMinutes": 1200,
+      "playtime2weeksMinutes": 1062,
       "playtimeForeverMinutes": 6118
     },
     {
@@ -38,18 +38,18 @@
       "playtimeForeverMinutes": 491
     },
     {
+      "appid": 550,
+      "name": "Left 4 Dead 2",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/550/header.jpg",
+      "playtime2weeksMinutes": 38,
+      "playtimeForeverMinutes": 2373
+    },
+    {
       "appid": 271590,
       "name": "Grand Theft Auto V Legacy",
       "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/271590/header.jpg",
       "playtime2weeksMinutes": 33,
       "playtimeForeverMinutes": 12381
-    },
-    {
-      "appid": 1062090,
-      "name": "Timberborn",
-      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1062090/header.jpg",
-      "playtime2weeksMinutes": 29,
-      "playtimeForeverMinutes": 674
     }
   ]
 }
