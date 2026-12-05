@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T04:33:07.710Z",
+  "updatedAt": "2026-12-05T13:55:06.111Z",
   "currentlyPlaying": null,
   "lastPlayed": {
     "appid": 489830,
@@ -45,11 +45,11 @@
       "playtimeForeverMinutes": 2373
     },
     {
-      "appid": 1062090,
-      "name": "Timberborn",
-      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1062090/header.jpg",
-      "playtime2weeksMinutes": 25,
-      "playtimeForeverMinutes": 674
+      "appid": 433340,
+      "name": "Slime Rancher",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/433340/header.jpg",
+      "playtime2weeksMinutes": 17,
+      "playtimeForeverMinutes": 374
     }
   ]
 }
