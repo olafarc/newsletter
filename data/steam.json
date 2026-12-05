@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T23:23:24.530Z",
+  "updatedAt": "2026-12-05T04:33:07.710Z",
   "currentlyPlaying": null,
   "lastPlayed": {
     "appid": 489830,
@@ -45,11 +45,11 @@
       "playtimeForeverMinutes": 2373
     },
     {
-      "appid": 271590,
-      "name": "Grand Theft Auto V Legacy",
-      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/271590/header.jpg",
-      "playtime2weeksMinutes": 33,
-      "playtimeForeverMinutes": 12381
+      "appid": 1062090,
+      "name": "Timberborn",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1062090/header.jpg",
+      "playtime2weeksMinutes": 25,
+      "playtimeForeverMinutes": 674
     }
   ]
 }
