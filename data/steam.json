@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-06T11:06:39.434Z",
+  "updatedAt": "2026-12-06T19:25:25.419Z",
   "currentlyPlaying": null,
   "lastPlayed": {
     "appid": 489830,
     "name": "The Elder Scrolls V: Skyrim Special Edition",
     "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/489830/header.jpg",
-    "playtime2weeksMinutes": 663,
-    "playtimeForeverMinutes": 6229
+    "playtime2weeksMinutes": 686,
+    "playtimeForeverMinutes": 6252
   },
   "recent": [
     {
       "appid": 489830,
       "name": "The Elder Scrolls V: Skyrim Special Edition",
       "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/489830/header.jpg",
-      "playtime2weeksMinutes": 663,
-      "playtimeForeverMinutes": 6229
+      "playtime2weeksMinutes": 686,
+      "playtimeForeverMinutes": 6252
     },
     {
       "appid": 813780,
