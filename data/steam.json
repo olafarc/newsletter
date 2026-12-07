@@ -1,12 +1,6 @@
 {
-  "updatedAt": "2026-12-07T01:21:06.036Z",
-  "currentlyPlaying": {
-    "appid": 227300,
-    "name": "Euro Truck Simulator 2",
-    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/227300/header.jpg",
-    "playtime2weeksMinutes": 83,
-    "playtimeForeverMinutes": 4790
-  },
+  "updatedAt": "2026-12-07T10:03:00.574Z",
+  "currentlyPlaying": null,
   "lastPlayed": {
     "appid": 489830,
     "name": "The Elder Scrolls V: Skyrim Special Edition",
@@ -37,18 +31,18 @@
       "playtimeForeverMinutes": 699
     },
     {
+      "appid": 227300,
+      "name": "Euro Truck Simulator 2",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/227300/header.jpg",
+      "playtime2weeksMinutes": 406,
+      "playtimeForeverMinutes": 5113
+    },
+    {
       "appid": 933110,
       "name": "Age of Empires III: Definitive Edition",
       "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/933110/header.jpg",
       "playtime2weeksMinutes": 273,
       "playtimeForeverMinutes": 491
-    },
-    {
-      "appid": 227300,
-      "name": "Euro Truck Simulator 2",
-      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/227300/header.jpg",
-      "playtime2weeksMinutes": 83,
-      "playtimeForeverMinutes": 4790
     },
     {
       "appid": 550,
