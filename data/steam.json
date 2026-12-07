@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-06T19:25:25.419Z",
-  "currentlyPlaying": null,
+  "updatedAt": "2026-12-07T01:21:06.036Z",
+  "currentlyPlaying": {
+    "appid": 227300,
+    "name": "Euro Truck Simulator 2",
+    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/227300/header.jpg",
+    "playtime2weeksMinutes": 83,
+    "playtimeForeverMinutes": 4790
+  },
   "lastPlayed": {
     "appid": 489830,
     "name": "The Elder Scrolls V: Skyrim Special Edition",
@@ -38,18 +44,18 @@
       "playtimeForeverMinutes": 491
     },
     {
+      "appid": 227300,
+      "name": "Euro Truck Simulator 2",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/227300/header.jpg",
+      "playtime2weeksMinutes": 83,
+      "playtimeForeverMinutes": 4790
+    },
+    {
       "appid": 550,
       "name": "Left 4 Dead 2",
       "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/550/header.jpg",
       "playtime2weeksMinutes": 38,
       "playtimeForeverMinutes": 2373
-    },
-    {
-      "appid": 433340,
-      "name": "Slime Rancher",
-      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/433340/header.jpg",
-      "playtime2weeksMinutes": 17,
-      "playtimeForeverMinutes": 374
     }
   ]
 }
