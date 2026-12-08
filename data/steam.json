@@ -1,21 +1,14 @@
 {
-  "updatedAt": "2026-12-08T08:56:04.292Z",
+  "updatedAt": "2026-12-08T21:01:25.843Z",
   "currentlyPlaying": null,
   "lastPlayed": {
-    "appid": 489830,
-    "name": "The Elder Scrolls V: Skyrim Special Edition",
-    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/489830/header.jpg",
-    "playtime2weeksMinutes": 570,
-    "playtimeForeverMinutes": 6252
+    "appid": 813780,
+    "name": "Age of Empires II: Definitive Edition",
+    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/813780/header.jpg",
+    "playtime2weeksMinutes": 523,
+    "playtimeForeverMinutes": 2305
   },
   "recent": [
-    {
-      "appid": 489830,
-      "name": "The Elder Scrolls V: Skyrim Special Edition",
-      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/489830/header.jpg",
-      "playtime2weeksMinutes": 570,
-      "playtimeForeverMinutes": 6252
-    },
     {
       "appid": 813780,
       "name": "Age of Empires II: Definitive Edition",
@@ -29,6 +22,13 @@
       "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/464920/header.jpg",
       "playtime2weeksMinutes": 513,
       "playtimeForeverMinutes": 699
+    },
+    {
+      "appid": 489830,
+      "name": "The Elder Scrolls V: Skyrim Special Edition",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/489830/header.jpg",
+      "playtime2weeksMinutes": 500,
+      "playtimeForeverMinutes": 6252
     },
     {
       "appid": 227300,
