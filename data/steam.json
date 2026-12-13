@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T09:49:48.642Z",
+  "updatedAt": "2026-12-13T01:38:59.304Z",
   "currentlyPlaying": null,
   "lastPlayed": {
     "appid": 489830,
@@ -31,17 +31,10 @@
       "playtimeForeverMinutes": 5177
     },
     {
-      "appid": 933110,
-      "name": "Age of Empires III: Definitive Edition",
-      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/933110/header.jpg",
-      "playtime2weeksMinutes": 273,
-      "playtimeForeverMinutes": 491
-    },
-    {
       "appid": 813780,
       "name": "Age of Empires II: Definitive Edition",
       "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/813780/header.jpg",
-      "playtime2weeksMinutes": 110,
+      "playtime2weeksMinutes": 76,
       "playtimeForeverMinutes": 2305
     },
     {
@@ -50,6 +43,13 @@
       "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/550/header.jpg",
       "playtime2weeksMinutes": 38,
       "playtimeForeverMinutes": 2373
+    },
+    {
+      "appid": 646910,
+      "name": "The Crew 2",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/646910/header.jpg",
+      "playtime2weeksMinutes": 23,
+      "playtimeForeverMinutes": 23
     }
   ]
 }
