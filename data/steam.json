@@ -1,27 +1,26 @@
 {
-  "updatedAt": "2026-12-13T15:11:44.332Z",
-  "currentlyPlaying": null,
+  "updatedAt": "2026-12-14T05:46:56.520Z",
+  "currentlyPlaying": {
+    "appid": 489830,
+    "name": "The Elder Scrolls V: Skyrim Special Edition",
+    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/489830/header.jpg",
+    "playtime2weeksMinutes": 633,
+    "playtimeForeverMinutes": 6752
+  },
   "lastPlayed": {
     "appid": 489830,
     "name": "The Elder Scrolls V: Skyrim Special Edition",
     "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/489830/header.jpg",
-    "playtime2weeksMinutes": 900,
-    "playtimeForeverMinutes": 6722
+    "playtime2weeksMinutes": 633,
+    "playtimeForeverMinutes": 6752
   },
   "recent": [
     {
       "appid": 489830,
       "name": "The Elder Scrolls V: Skyrim Special Edition",
       "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/489830/header.jpg",
-      "playtime2weeksMinutes": 900,
-      "playtimeForeverMinutes": 6722
-    },
-    {
-      "appid": 464920,
-      "name": "Surviving Mars",
-      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/464920/header.jpg",
-      "playtime2weeksMinutes": 513,
-      "playtimeForeverMinutes": 699
+      "playtime2weeksMinutes": 633,
+      "playtimeForeverMinutes": 6752
     },
     {
       "appid": 227300,
@@ -29,6 +28,13 @@
       "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/227300/header.jpg",
       "playtime2weeksMinutes": 469,
       "playtimeForeverMinutes": 5177
+    },
+    {
+      "appid": 464920,
+      "name": "Surviving Mars",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/464920/header.jpg",
+      "playtime2weeksMinutes": 401,
+      "playtimeForeverMinutes": 699
     },
     {
       "appid": 550,
