@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T17:28:57.624Z",
+  "updatedAt": "2026-12-16T08:07:41.101Z",
   "currentlyPlaying": null,
   "lastPlayed": {
     "appid": 489830,
@@ -29,13 +29,6 @@
       "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/550/header.jpg",
       "playtime2weeksMinutes": 159,
       "playtimeForeverMinutes": 2493
-    },
-    {
-      "appid": 464920,
-      "name": "Surviving Mars",
-      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/464920/header.jpg",
-      "playtime2weeksMinutes": 25,
-      "playtimeForeverMinutes": 699
     },
     {
       "appid": 646910,
