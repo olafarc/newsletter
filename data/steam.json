@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:58:24.484Z",
+  "updatedAt": "2026-12-17T06:52:10.008Z",
   "currentlyPlaying": null,
   "lastPlayed": {
     "appid": 489830,
@@ -27,7 +27,7 @@
       "appid": 550,
       "name": "Left 4 Dead 2",
       "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/550/header.jpg",
-      "playtime2weeksMinutes": 159,
+      "playtime2weeksMinutes": 120,
       "playtimeForeverMinutes": 2493
     },
     {
