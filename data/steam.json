@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T01:24:05.556Z",
+  "updatedAt": "2026-12-21T07:29:12.761Z",
   "currentlyPlaying": null,
   "lastPlayed": {
     "appid": 489830,
@@ -17,18 +17,18 @@
       "playtimeForeverMinutes": 6786
     },
     {
-      "appid": 227300,
-      "name": "Euro Truck Simulator 2",
-      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/227300/header.jpg",
-      "playtime2weeksMinutes": 357,
-      "playtimeForeverMinutes": 5177
-    },
-    {
       "appid": 550,
       "name": "Left 4 Dead 2",
       "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/550/header.jpg",
       "playtime2weeksMinutes": 120,
       "playtimeForeverMinutes": 2493
+    },
+    {
+      "appid": 227300,
+      "name": "Euro Truck Simulator 2",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/227300/header.jpg",
+      "playtime2weeksMinutes": 63,
+      "playtimeForeverMinutes": 5177
     },
     {
       "appid": 646910,
