@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T22:07:22.297Z",
+  "updatedAt": "2026-12-21T01:24:05.556Z",
   "currentlyPlaying": null,
   "lastPlayed": {
     "appid": 489830,
@@ -20,7 +20,7 @@
       "appid": 227300,
       "name": "Euro Truck Simulator 2",
       "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/227300/header.jpg",
-      "playtime2weeksMinutes": 469,
+      "playtime2weeksMinutes": 357,
       "playtimeForeverMinutes": 5177
     },
     {
