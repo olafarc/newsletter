@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-21T23:42:33.944Z",
-  "currentlyPlaying": null,
+  "updatedAt": "2026-12-22T04:45:17.418Z",
+  "currentlyPlaying": {
+    "appid": 264710,
+    "name": "Subnautica",
+    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/264710/header.jpg",
+    "playtime2weeksMinutes": 7,
+    "playtimeForeverMinutes": 46
+  },
   "lastPlayed": {
     "appid": 489830,
     "name": "The Elder Scrolls V: Skyrim Special Edition",
@@ -27,7 +33,7 @@
       "appid": 227300,
       "name": "Euro Truck Simulator 2",
       "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/227300/header.jpg",
-      "playtime2weeksMinutes": 63,
+      "playtime2weeksMinutes": 36,
       "playtimeForeverMinutes": 5177
     },
     {
@@ -36,6 +42,13 @@
       "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/646910/header.jpg",
       "playtime2weeksMinutes": 23,
       "playtimeForeverMinutes": 23
+    },
+    {
+      "appid": 264710,
+      "name": "Subnautica",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/264710/header.jpg",
+      "playtime2weeksMinutes": 7,
+      "playtimeForeverMinutes": 46
     }
   ]
 }
