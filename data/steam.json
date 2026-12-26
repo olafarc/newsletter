@@ -1,21 +1,14 @@
 {
-  "updatedAt": "2026-12-25T21:46:36.864Z",
+  "updatedAt": "2026-12-26T01:54:18.132Z",
   "currentlyPlaying": null,
   "lastPlayed": {
-    "appid": 489830,
-    "name": "The Elder Scrolls V: Skyrim Special Edition",
-    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/489830/header.jpg",
-    "playtime2weeksMinutes": 187,
-    "playtimeForeverMinutes": 6786
+    "appid": 550,
+    "name": "Left 4 Dead 2",
+    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/550/header.jpg",
+    "playtime2weeksMinutes": 120,
+    "playtimeForeverMinutes": 2493
   },
   "recent": [
-    {
-      "appid": 489830,
-      "name": "The Elder Scrolls V: Skyrim Special Edition",
-      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/489830/header.jpg",
-      "playtime2weeksMinutes": 187,
-      "playtimeForeverMinutes": 6786
-    },
     {
       "appid": 550,
       "name": "Left 4 Dead 2",
@@ -29,6 +22,13 @@
       "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/264710/header.jpg",
       "playtime2weeksMinutes": 68,
       "playtimeForeverMinutes": 107
+    },
+    {
+      "appid": 489830,
+      "name": "The Elder Scrolls V: Skyrim Special Edition",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/489830/header.jpg",
+      "playtime2weeksMinutes": 63,
+      "playtimeForeverMinutes": 6786
     }
   ]
 }
