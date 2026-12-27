@@ -1,21 +1,14 @@
 {
-  "updatedAt": "2026-12-27T02:05:15.512Z",
+  "updatedAt": "2026-12-27T09:04:36.754Z",
   "currentlyPlaying": null,
   "lastPlayed": {
-    "appid": 550,
-    "name": "Left 4 Dead 2",
-    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/550/header.jpg",
-    "playtime2weeksMinutes": 120,
-    "playtimeForeverMinutes": 2493
+    "appid": 264710,
+    "name": "Subnautica",
+    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/264710/header.jpg",
+    "playtime2weeksMinutes": 68,
+    "playtimeForeverMinutes": 107
   },
   "recent": [
-    {
-      "appid": 550,
-      "name": "Left 4 Dead 2",
-      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/550/header.jpg",
-      "playtime2weeksMinutes": 120,
-      "playtimeForeverMinutes": 2493
-    },
     {
       "appid": 264710,
       "name": "Subnautica",
@@ -29,6 +22,13 @@
       "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/489830/header.jpg",
       "playtime2weeksMinutes": 63,
       "playtimeForeverMinutes": 6786
+    },
+    {
+      "appid": 550,
+      "name": "Left 4 Dead 2",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/550/header.jpg",
+      "playtime2weeksMinutes": 42,
+      "playtimeForeverMinutes": 2493
     }
   ]
 }
